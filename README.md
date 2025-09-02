@@ -54,13 +54,13 @@ The script generates two main outputs upon successful execution:
 To run this project, you need to have Python installed.
 
 1. **Clone the repository:**  
-   git clone \[https://github.com/your-username/your-repo-name.git\](https://github.com/your-username/your-repo-name.git)  
-   cd your-repo-name
+   git clone https://github.com/judybitar/star-wars-planets.git
+   cd star-wars-planets
 
-2. **Install dependencies:**  
+3. **Install dependencies:**  
    pip install pandas requests matplotlib numpy
 
-3. **Run the script:**  
+4. **Run the script:**  
    python main.py
 
 The script will print the top 10 planets to your console and save the output files (planets\_with\_scores.csv and top\_10\_planets\_score.png) in the project directory.
